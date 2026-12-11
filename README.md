@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**gustavomaarcelino/gustavomaarcelino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# GUSTAVO MARCELINO
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Data Engineering | Cybersecurity
+
+Building data pipelines. Understanding networks. Exploring security.
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm focused on Data Engineering and continuously developing my knowledge of Cybersecurity.
+
+I enjoy understanding how data flows through systems, building reliable data pipelines and exploring computer networks and information security.
+
+My main areas of interest are:
+
+- Data Engineering & Data Architecture
+- ETL/ELT Pipelines
+- Data Modeling
+- Cloud Data Platforms
+- Computer Networks
+- Cybersecurity & OSINT
+
