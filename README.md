@@ -1,5 +1,4 @@
-
-## Data · Technology · Security
+# Data · Technology · Security
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=gustavomaarcelino&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213704016%3Fu%3Ddc320a770d052b1fb2463cc8bfbf5af8d1add7f1%26v%3D4" alt="Gustavo Marcelino profile banner" />
@@ -11,7 +10,7 @@
 
 ### Data Engineering | Cybersecurity
 
-*Building data pipelines. Understanding networks. Exploring security.*
+*Building data pipelines, exploring technology, and developing security knowledge.*
 
 </div>
 
@@ -19,16 +18,16 @@
 
 ## About Me
 
-I'm focused on Data Engineering, developing practical knowledge in data architecture, ETL/ELT pipelines and cloud technologies.
+My primary focus is **Data Engineering**, where I develop practical skills in data pipelines, data architecture, ETL/ELT processes, and cloud technologies.
 
-I'm also exploring Cybersecurity, computer networks and information security through technical studies and hands-on projects.
+Alongside this, I am building my knowledge of **Cybersecurity and Computer Networks**, exploring network protocols, information security, and OSINT through practical studies.
 
-## Operating Principles
+## Focus & Approach
 
-<pre><code>MAIN FOCUS  = Data Engineering
-INTERESTS   = Cybersecurity & Computer Networks
-APPROACH    = Practical Learning & Continuous Improvement
-ENVIRONMENT = Cloud & Data Platforms</code></pre>
+<pre><code>PRIMARY FOCUS = Data Engineering
+SECONDARY     = Cybersecurity & Computer Networks
+APPROACH      = Hands-on Learning & Continuous Improvement
+ENVIRONMENT   = Cloud & Data Platforms</code></pre>
 
 ## Data Engineering
 
@@ -36,10 +35,11 @@ ENVIRONMENT = Cloud & Data Platforms</code></pre>
 - SQL
 - PostgreSQL & MySQL
 - Google BigQuery
-- Google Cloud Platform
+- Google Cloud Platform (GCP)
 - Apache Airflow
 - Docker
-- ETL/ELT & Data Modeling
+- ETL/ELT Pipelines
+- Data Modeling
 
 ## Cybersecurity & Networking
 
@@ -65,13 +65,13 @@ ENVIRONMENT = Cloud & Data Platforms</code></pre>
 ## Featured Projects
 
 - **[Airflow](https://github.com/gustavomaarcelino/Airflow)** — Data Engineering and workflow orchestration.
-- **[Cybersecurity Lab](https://github.com/gustavomaarcelino/cybersecurity-lab)** — Computer networks and cybersecurity studies.
+- **[Cybersecurity Lab](https://github.com/gustavomaarcelino/cybersecurity-lab)** — Practical studies in computer networks and cybersecurity.
 
 ## Currently Learning
 
 - API integration and data ingestion.
 - Data pipeline architecture.
-- Cloud data engineering.
+- Cloud Data Engineering.
 - Network protocols.
 - Cybersecurity fundamentals.
 
@@ -79,7 +79,7 @@ ENVIRONMENT = Cloud & Data Platforms</code></pre>
 
 <p align="center">
   <a href="https://github.com/gustavomaarcelino">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
